@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Calculator</title>
+  <link rel="stylesheet" href="styles/calculator.css">
+</head>
+<body>
+    <div id="calculator">
+      <input type="text" id="display" readonly>
+
+      <div class="btns">
+      <button class="buttons"
+      onclick="curretnDisplay='';document.querySelector('#display').value=curretnDisplay;"> c</button>
+
+      <button class="buttons" onclick="curretnDisplay=curretnDisplay+'1';document.querySelector('#display').value=curretnDisplay;"> 1</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'2';document.querySelector('#display').value=curretnDisplay;"> 2</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'+';document.querySelector('#display').value=curretnDisplay;"> +</button>
+
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'3';document.querySelector('#display').value=curretnDisplay;"> 3</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'4';document.querySelector('#display').value=curretnDisplay;"> 4</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'-';document.querySelector('#display').value=curretnDisplay;"> -</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'5';document.querySelector('#display').value=curretnDisplay;"> 5</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'6';document.querySelector('#display').value=curretnDisplay;"> 6</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'*';document.querySelector('#display').value=curretnDisplay;"> *</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'7';document.querySelector('#display').value=curretnDisplay;"> 7</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'8';document.querySelector('#display').value=curretnDisplay;"> 8</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'/';document.querySelector('#display').value=curretnDisplay;"> /</button>
+
+      <button class="buttons"
+      onclick="
+      curretnDisplay=eval(curretnDisplay);document.querySelector('#display').value=curretnDisplay;"> =</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'9';document.querySelector('#display').value=curretnDisplay;"> 9</button>
+
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'0';document.querySelector('#display').value=curretnDisplay;"> 0</button>
+      
+      <button class="buttons"
+      onclick="curretnDisplay=curretnDisplay+'.';document.querySelector('#display').value=curretnDisplay;"> .</button>
+
+      </div>
+    
+    </div>
+
+    <script>
+      let curretnDisplay = '';
+      document.querySelector('#display').value=curretnDisplay;
+    </script>
+</body>
+</html>
